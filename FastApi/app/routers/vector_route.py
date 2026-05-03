@@ -1,5 +1,6 @@
 from fastapi import APIRouter
 from app.services.vector_service import insert_vectors, search_vectors
+from app.helpers.notification import send_slack_notification
 
 router = APIRouter()
 
@@ -10,4 +11,5 @@ def load_vectors():
 
 @router.get("/search")
 def search(q: str):
+    send_slack_notification("✅ Operation succeeded", "success")
     return search_vectors(q)

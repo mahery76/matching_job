@@ -70,6 +70,7 @@ export default function Layout() {
   const navItems = [
     { name: "Home", path: "/", icon: Home },
     { name: "Settings", path: "/settings", icon: Settings },
+    { name: "Recruter", path: "/recruter", icon: LayoutDashboard },
   ];
 
   const sidebarVariants = {

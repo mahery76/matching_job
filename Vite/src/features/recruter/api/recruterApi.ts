@@ -1,16 +1,16 @@
 import axiosInstance from "../../../services/api/axiosInstance";
 
-export interface VectorResult {
+export interface CandidatSuggere {
     id: string;
     score: number;
     text: string;
 }
 
-export const getUsers = async (): Promise<VectorResult[]> => {
-    const response = await axiosInstance.get<VectorResult[]>(
+export const GetCandidatsSuggeres = async (ficheDePoste: string): Promise<CandidatSuggere[]> => {
+    const response = await axiosInstance.get<CandidatSuggere[]>(
         "/vectors/search",
         {
-            params: { q: "apple is a tech" }
+            params: { q: ficheDePoste }
         }
     );
     // console.log("API Response:", response);
