@@ -69,7 +69,6 @@ export default function Layout() {
 
   const navItems = [
     { name: "Home", path: "/", icon: Home },
-    { name: "Dashboard", path: "/dashboard", icon: LayoutDashboard },
     { name: "Settings", path: "/settings", icon: Settings },
   ];
 

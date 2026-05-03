@@ -9,7 +9,6 @@ export default function App() {
       <Routes>
         <Route path="/" element={<Layout />}>
           <Route index element={<Home />} />
-          <Route path="dashboard" element={<div className="text-2xl font-bold">Dashboard Placeholder</div>} />
           <Route path="settings" element={<Settings />} />
         </Route>
       </Routes>
